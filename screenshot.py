@@ -1,4 +1,5 @@
 # a program for taking screenshots of dance moms every few secs
+# press 'b' to start taking screenshots, press 'v' to stop
 
 import time
 import threading
